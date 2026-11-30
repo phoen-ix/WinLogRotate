@@ -81,7 +81,7 @@ IIS - Default Web Site
 
 ---
 
-## Install
+## Quick start
 
 Two executables, and the split is deliberate. `winlogrotate.exe` is NativeAOT with **no
 dependencies at all** — it's what the scheduler runs unattended as SYSTEM on a freshly-imaged
@@ -356,4 +356,4 @@ request, and a release waits for it.
 
 ## License
 
-MIT. See [LICENSE](LICENSE).
+MIT - see [LICENSE](LICENSE).
