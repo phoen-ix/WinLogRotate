@@ -1,8 +1,8 @@
 <Project>
 
-  <!-- The build settings WinLogRotate, displayRotate and pawse share. This file is canonical;
-       the other two carry fleet-copy marked copies (fleet copies reports drift). Repo-specific
-       settings stay in each repo's Directory.Build.props, which imports this. -->
+  <!-- The build settings every .NET repo shares (~/repos/.fleet/STANDARDS.md). This file is
+       canonical; the others carry fleet-copy marked copies (fleet copies reports drift).
+       Repo-specific settings stay in each repo's Directory.Build.props, which imports this. -->
   <PropertyGroup>
     <LangVersion>latest</LangVersion>
     <Nullable>enable</Nullable>
