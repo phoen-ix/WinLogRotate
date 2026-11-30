@@ -64,7 +64,5 @@ dotnet_naming_symbols.private_fields.applicable_accessibilities = private
 dotnet_naming_style.underscore_camel.required_prefix = _
 dotnet_naming_style.underscore_camel.capitalization = camel_case
 
-# Every schedule decision takes a TimeProvider so FakeTimeProvider can drive it.
-# DateTime.Now in the engine is how you get a test suite that can't test DST.
-# Interop/ is exempt (it wraps Win32 FILETIME conversions).
+# CA1305: format and parse with an explicit culture (IFormatProvider).
 dotnet_diagnostic.CA1305.severity = warning
