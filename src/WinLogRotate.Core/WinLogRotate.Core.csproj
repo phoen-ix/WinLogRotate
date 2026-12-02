@@ -28,7 +28,7 @@
     <!-- The only .NET TOML library with a full-fidelity syntax tree: comments and formatting
          survive a parse-mutate-write cycle, which is what lets the GUI edit one value in a
          hand-written config without vandalising the rest of it. -->
-    <PackageReference Include="Tomlyn" Version="2.10.1" />
+    <PackageReference Include="Tomlyn" Version="2.11.1" />
   </ItemGroup>
 
   <ItemGroup>
